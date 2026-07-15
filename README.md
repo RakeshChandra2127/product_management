@@ -1,95 +1,65 @@
-# 🚗 Commute Pods — Product Case Study
+# 📋 Product Management Portfolio
 
-> **A trust-based, recurring micro-carpooling feature for high-density urban commute corridors.**
-
-[![Status](https://img.shields.io/badge/Status-Case%20Study-blue)]()
-[![Focus](https://img.shields.io/badge/Focus-Product%20Management-green)]()
-[![Market](https://img.shields.io/badge/Market-Bangalore%20Tech%20Parks-orange)]()
+> A collection of analytical, data-driven product case studies demonstrating first-principles thinking, growth strategy, ML product definition, and rigorous experimentation.
 
 ---
 
-## 📌 Overview
+## 🗂️ Projects
 
-This repository contains a comprehensive product case study for **Commute Pods** — a proposed feature for a ride-sharing startup that solves the fundamental trust and timing friction in carpooling by enabling verified, recurring ride groups within corporate and university networks.
+### Project 1: [Commute Pods — Trust-Based Micro-Carpooling](case-study/full-case-study.md) 🚗
 
-**Core Thesis:** Traditional carpooling fails not because of a supply problem, but because of a *trust* problem and a *coordination* problem. Commute Pods solves both by constraining the network to verified professional identities and automating recurring schedules.
+> *A 0-to-1 feature for a ride-sharing startup that solves the fundamental trust and timing friction in carpooling.*
 
----
-
-## 📂 Repository Structure
-
-```
-├── case-study/
-│   ├── 01-problem-statement.md          # First-principles breakdown
-│   ├── 02-user-personas.md              # Detailed persona analysis
-│   ├── 03-prd-core.md                   # Product Requirements Document
-│   ├── 04-growth-experiment.md          # Scrappy growth playbook
-│   ├── 05-funnel-analysis.md            # Funnel mapping & interventions
-│   └── full-case-study.md              # Complete consolidated document
-├── diagrams/
-│   └── funnel-diagram.md               # Mermaid-based funnel visualization
-├── assets/
-│   └── metrics-framework.md            # Metrics definitions & targets
-└── README.md
-```
-
----
-
-## 🎯 Key Highlights
-
-| Section | What It Proves |
+| Dimension | Detail |
 |---|---|
-| **Problem Statement** | First-principles thinking; ability to decompose complex marketplace failures |
-| **User Personas** | User research instinct; empathy-driven product thinking |
-| **PRD Core** | Structured product thinking; metric selection for marketplace dynamics |
-| **Growth Experiment** | Scrappy execution mindset; hypothesis-driven experimentation |
-| **Funnel Analysis** | Analytical rigor; data-driven intervention design |
+| **Skills Demonstrated** | First-principles thinking, marketplace growth, funnel analysis, user personas |
+| **Key Insight** | Trust is not computed through ratings — it's transferred from shared identity (corporate email verification) |
+| **Target Market** | Outer Ring Road, Bangalore (150,000 daily tech commuters) |
+| **Growth Result** | 500 users in 6 weeks at ₹36 CAC (vs industry ₹800–1,200) |
+| **Funnel Improvement** | 35% conversion uplift from 6 targeted interventions |
+
+📂 **Files:** [`case-study/`](case-study/) | [`assets/`](assets/) | [`diagrams/`](diagrams/)
 
 ---
 
-## 🧠 First-Principles Insight
+### Project 2: [Predictive Interventions — ML-Powered Churn Reduction](predictive-interventions/README.md) 🧠
 
-Traditional carpooling platforms treat the problem as:
-> *"How do we match any driver with any rider?"*
+> *An ML engine that predicts subscription churn 14 days in advance and triggers personalized, automated retention interventions.*
 
-Commute Pods reframes it as:
-> *"How do we make strangers feel like colleagues — before they get in the car?"*
+| Dimension | Detail |
+|---|---|
+| **Skills Demonstrated** | Subscription economics, ML product definition, A/B testing, phased rollout |
+| **Key Insight** | A 0.325 percentage point churn reduction (6.5% → 6.175%) generates $38.6M/year in incremental ARR |
+| **Context** | Duolingo-style consumer subscription app (7.6M subscribers) |
+| **Model** | 25-feature XGBoost model with SHAP-based churn reason classification |
+| **Experiment Design** | Rigorous 3-group A/B test (Treatment + Placebo + Control) with 4 guardrail metrics |
 
-The insight: **Trust is not built through ratings. Trust is borrowed from shared identity.**
-
----
-
-## 📊 North Star Metric
-
-**Weekly Active Pod Rides (WAPR)** — The number of completed rides within active Pods per week.
-
-This metric captures:
-- ✅ Supply-demand matching (ride completed)
-- ✅ Retention signal (weekly recurrence)
-- ✅ Pod health (active pods = functioning trust networks)
+📂 **Files:** [`predictive-interventions/`](predictive-interventions/)
 
 ---
 
-## 🚀 Quick Start
+## 🧠 Why These Two Projects?
 
-Read the full case study: [`case-study/full-case-study.md`](case-study/full-case-study.md)
+| | Project 1: Commute Pods | Project 2: Predictive Interventions |
+|---|---|---|
+| **Product stage** | 0-to-1 (new feature) | Optimization (existing product) |
+| **Core skill** | Creative problem-solving | Analytical rigor |
+| **Data approach** | Qualitative (personas, pain points) | Quantitative (ML, financial models) |
+| **Growth strategy** | Guerrilla + organic | Product-led + algorithmic |
+| **Metric focus** | Marketplace liquidity | Retention economics |
+| **Business model** | Two-sided marketplace | Subscription / SaaS |
 
-Or explore section-by-section:
-1. [Problem Statement & First Principles](case-study/01-problem-statement.md)
-2. [User Personas & Pain Points](case-study/02-user-personas.md)
-3. [PRD Core](case-study/03-prd-core.md)
-4. [Growth Experiment Design](case-study/04-growth-experiment.md)
-5. [Funnel Analysis & Marketplace Behavior](case-study/05-funnel-analysis.md)
+Together, they demonstrate the full spectrum of PM skills: **from imagining a new product to optimizing an existing one with data science.**
 
 ---
 
 ## 👤 Author
 
-**Rakesh Chandra** — Aspiring Product Manager  
-*Built with analytical rigor, first-principles thinking, and an obsession for messy real-world execution.*
+**Rakesh Chandra**  
+Aspiring Product Manager | First-principles thinker | Data-driven decision maker
 
 ---
 
 ## 📜 License
 
-This case study is shared for educational and portfolio purposes.
+These case studies are shared for educational and portfolio purposes.
