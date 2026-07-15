@@ -125,7 +125,7 @@ This case study designs a complete ML-powered retention system for a consumer su
 
 ## 👤 Author
 
-**Rakesh Chandra** — Aspiring Product Manager  
+**Rakesh Chandra Behera** — Aspiring Product Manager  
 *Built with analytical rigor, statistical discipline, and an obsession for retention economics.*
 
 ---
